@@ -67,3 +67,8 @@ The pipeline ingests 7 relational tables from CSV files into MySQL:
    ```bash
    git clone [https://github.com/your-username/ecommerce-sql-python-analysis.git](https://github.com/your-username/ecommerce-sql-python-analysis.git)
    cd ecommerce-sql-python-analysis
+
+   ## 📊 Dataset Source
+This project uses the **Olist Brazilian E-Commerce Dataset**, which includes customer, order, payment, product, seller, and geolocation data.
+
+* **Dataset Link:** http://localhost:8888/notebooks/project.ipynb
